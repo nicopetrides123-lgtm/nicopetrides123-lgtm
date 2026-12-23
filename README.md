@@ -9,15 +9,15 @@ I'm a sophomore at Oregon State University majoring in Data Science and Finance,
 ## Apps
 
 <a href="https://apps.apple.com/app/id6805579459"><img src="assets/sigmaquest.svg" width="207" align="top" alt="SigmaQuest: Intro stats course, 112 lessons"></a>
+<a href="https://apps.apple.com/app/id6798856216"><img src="assets/econ.svg" width="207" align="top" alt="Econ Daily: Economics course, 148 lessons"></a>
 <a href="https://apps.apple.com/app/id6815418336"><img src="assets/signquest.svg" width="207" align="top" alt="SignQuest: Learn ASL, 82 signs"></a>
 <a href="https://apps.apple.com/app/id6814905178"><img src="assets/glidepath.svg" width="207" align="top" alt="Glidepath: ASTB-E test prep, 508 questions"></a>
 <a href="https://apps.apple.com/app/id6801222480"><img src="assets/pourfolio.svg" width="207" align="top" alt="Pourfolio: Drink journal, Reads bottle labels"></a>
 <a href="https://apps.apple.com/app/id6812588250"><img src="assets/dailyhealth.svg" width="207" align="top" alt="DailyHealth: Private diary, No account"></a>
 <a href="https://apps.apple.com/app/id6802097602"><img src="assets/blockburst.svg" width="207" align="top" alt="BlockBurst: Block puzzle, 60 levels"></a>
 <a href="https://apps.apple.com/app/id6809574669"><img src="assets/matcha.svg" width="207" align="top" alt="Matcha Shop Tycoon: Business game, Run a matcha shop"></a>
-<img src="assets/more.svg" width="207" align="top" alt="Eight more in the works">
 
-In the works: EconQuest, LedgerQuest, Math Quest, ʻŌleloQuest, Cashflow, Derivatives 101, Nova Swarm, and Corvale.
+In the works: Mathmend, Actuary Prep, LedgerQuest, Cashflow, Derivatives 101, ʻŌleloQuest, Nova Swarm, and Corvale.
 
 ## Finance models
 
