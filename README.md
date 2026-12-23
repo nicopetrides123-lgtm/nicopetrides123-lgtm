@@ -21,10 +21,7 @@ In the works: EconQuest, LedgerQuest, Math Quest, ʻŌleloQuest, Cashflow, Deriv
 
 ## Finance models
 
-<img src="assets/opentext.svg" width="419" align="top" alt="IRR on an OpenText buyout: 17.3%. LBO with debt schedule, 2.2x MOIC">
-<img src="assets/hershey.svg" width="419" align="top" alt="EPS, Mondelez buys Hershey: -32%. Hypothetical $64.8B deal, year one">
-<img src="assets/spacex.svg" width="419" align="top" alt="SpaceX, valued by segment: 3 in 1. DCF: Starlink, launch, and Starship">
-<img src="assets/fund.svg" width="419" align="top" alt="Petrides Fund: $100M. Hypothetical, with an options overlay">
+<p><img src="assets/opentext.svg" width="419" align="top" alt="IRR on an OpenText buyout: 17.3%. LBO with debt schedule, 2.2x MOIC"> <img src="assets/hershey.svg" width="419" align="top" alt="EPS, Mondelez buys Hershey: -32%. Hypothetical $64.8B deal, year one"> <img src="assets/spacex.svg" width="419" align="top" alt="SpaceX, valued by segment: 3 in 1. DCF: Starlink, launch, and Starship"> <img src="assets/fund.svg" width="419" align="top" alt="Petrides Fund: $100M. Hypothetical, with an options overlay"></p>
 
 ## Skills
 
